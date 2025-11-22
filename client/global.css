@@ -1,0 +1,89 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * StockMaster Color Theme
+   * Primary Color (Rich Blue): #0047AB
+   * Primary Dark (Navbar / Sidebar): #002B5B
+   * Primary Light (Highlights): #E3EEFF
+   * Background: #FFFFFF
+   * Card Background: #F7F7F7
+   * Text Primary: #000000
+   * Text Secondary: #5A5A5A
+   * Border / Lines: #E0E0E0
+   * CTA Button: #FFC107
+   * Status Colors: Draft #BDBDBD, Ready #0047AB, Waiting #FF9800, Done #4CAF50, Out of Stock #D32F2F
+  */
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+
+    --card: 0 0% 97.3%;
+    --card-foreground: 0 0% 0%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+
+    --primary: 212 100% 33.5%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 212 100% 9.8%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 74%;
+    --muted-foreground: 0 0% 35%;
+
+    --accent: 45 100% 50%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 78% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 87.8%;
+    --input: 0 0% 97.3%;
+    --ring: 212 100% 33.5%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 212 100% 9.8%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 45 100% 50%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 212 100% 33.5%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 212 100% 15%;
+    --sidebar-ring: 45 100% 50%;
+
+    --status-draft: 0 0% 74%;
+    --status-ready: 212 100% 33.5%;
+    --status-waiting: 33 100% 50%;
+    --status-done: 142 76% 36%;
+    --status-out-of-stock: 0 78% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}
